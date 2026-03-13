@@ -1,0 +1,15 @@
+LTspice 26.0.1 for Windows
+Circuit: C:\Users\ayand\OneDrive\Documents\Electrical engineering\ELA216\LI MODELS\LI2 MODEL\Procedure1-7.net
+Start Time: Tue Mar 10 10:22:35 2026
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 0.262 seconds.
+
+Files loaded:
+C:\Users\ayand\OneDrive\Documents\Electrical engineering\ELA216\LI MODELS\LI2 MODEL\Procedure1-7.net
+C:\Users\ayand\OneDrive\Documents\Electrical engineering\ELA216\LI MODELS\LI2 MODEL\uA741.sub
+

@@ -1,0 +1,37 @@
+* Note: With a real uA741, UTP/LTP may shift slightly because the
+
+* 741 output typically doesn’t swing exactly to ±15 V (headroom).
+
+* ============================================================
+
+ 
+
+.subckt uA741 INP INM VPLUS VMIN OUT
+
+* Simple high-gain limited op-amp for Schmitt trigger labs
+
+ 
+.param A0=1e6
+
+.param VHEAD=2
+
+ 
+* High gain stage
+
+BAMP N1 0 V = A0*V(INP,INM)
+
+ 
+* Output limiter to near rails
+
+BOUT OUT 0 V = limit( V(N1), V(VMIN)+VHEAD, V(VPLUS)-VHEAD )
+
+ 
+* Light output resistance (optional)
+
+Rout OUT 0 1Meg
+
+ 
+.ends uA741
+
+ 
+
